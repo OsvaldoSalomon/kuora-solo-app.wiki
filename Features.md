@@ -12,7 +12,7 @@
 * Logged in users can delete their own question
 
 # 3. Answers
-* Logged in users can ask questions
-* Logged in users can view questions
-* Logged in users can update their own question
-* Logged in users can delete their own question
+* Logged in users can answer questions
+* Logged in users can view answer 
+* Logged in users can update their own answer 
+* Logged in users can delete their own answer 
